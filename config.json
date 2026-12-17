@@ -1,0 +1,36 @@
+{
+  "sample_rate": 16000,
+  "blocksize": 8000,
+  "devices": {
+    "microphone": null,
+    "speaker": null
+  },
+  "wake_words": ["альтрон", "пятница"],
+  "models": {
+    "vosk": "models/vosk-model-small-ru-0.22",
+    "piper": {
+      "альтрон": "models/ru_RU-ruslan-medium.onnx",
+      "пятница": "models/ru_RU-irina-medium.onnx",
+      "default": "models/ru_RU-ruslan-medium.onnx"
+    }
+  },
+  "listen": {
+    "command_timeout_sec": 6.0,
+    "silence_threshold": 0.012,
+    "silence_duration_sec": 0.7
+  },
+  "voice": {
+    "acknowledge": false,
+    "unknown_reply": "Не понял. Начните с «Альтрон» или «Пятница».",
+    "error_reply": "Ошибка при выполнении команды."
+  },
+  "volume": {
+    "step": 0.15,
+    "default": 90
+  },
+  "gpio": {
+    "enabled": false,
+    "led_pin": 17,
+    "mute_button_pin": 27
+  }
+}
